@@ -1,0 +1,18 @@
+# Configuration locale
+config.php
+config.termux.php
+
+# Sauvegardes de bases de données
+*.sql
+*_backup.sql
+
+# Sauvegardes de fichiers
+*.bak
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires
+*.log
+*.tmp
